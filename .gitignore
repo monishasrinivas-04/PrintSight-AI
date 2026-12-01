@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+runs/
+data/yolo/
+*.pt
+!models/best.pt
+.env
+.DS_Store

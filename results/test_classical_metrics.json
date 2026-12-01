@@ -1,0 +1,51 @@
+{
+  "pages": 200,
+  "failed_alignments": 0,
+  "mode": "in-memory",
+  "detector": "classical",
+  "threshold": 12.0,
+  "defects": {
+    "precision": 0.703,
+    "recall": 0.901,
+    "per_class": {
+      "streak": {
+        "precision": 0.567,
+        "recall": 0.757,
+        "predicted": 104,
+        "ground_truth": 74
+      },
+      "banding": {
+        "precision": 0.761,
+        "recall": 1.0,
+        "predicted": 109,
+        "ground_truth": 106
+      },
+      "spot": {
+        "precision": 0.628,
+        "recall": 0.833,
+        "predicted": 156,
+        "ground_truth": 66
+      },
+      "misregistration": {
+        "precision": 0.96,
+        "recall": 0.955,
+        "predicted": 75,
+        "ground_truth": 88
+      }
+    }
+  },
+  "pages_with_defects_flagged": 0.994,
+  "clean_pages_false_alarm": 0.0,
+  "clean_pages": 29,
+  "colour": {
+    "drift_flagged": 1.0,
+    "ink_and_direction_correct": 1.0,
+    "false_drift_flags": 0.008,
+    "drift_pages": 76
+  },
+  "alignment_px": {
+    "mean": 0.585,
+    "p95": 2.021
+  },
+  "seconds_per_page": 1.09
+}

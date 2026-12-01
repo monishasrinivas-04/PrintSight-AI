@@ -1,0 +1,22 @@
+[
+ {"q": "a pale stripe runs the full length of the sheet in the direction it came out", "topic": "streak"},
+ {"q": "nozzle check shows missing segments and the print has gaps", "topic": "streak"},
+ {"q": "black vertical line appears on every copy at the same place", "topic": "streak"},
+ {"q": "charge wire might be dirty, there is a light line", "topic": "streak"},
+ {"q": "bars across the width of the image, alternating light and dark", "topic": "banding"},
+ {"q": "the same defect comes back every 75 mm down the page", "topic": "banding"},
+ {"q": "skies in photos show horizontal stripes", "topic": "banding"},
+ {"q": "density is uneven from top to bottom in strips", "topic": "banding"},
+ {"q": "random specks of toner on blank areas", "topic": "spot"},
+ {"q": "doughnut shaped marks in the solid blue", "topic": "spot"},
+ {"q": "pinholes in the black background", "topic": "spot"},
+ {"q": "little blobs of ink here and there", "topic": "spot"},
+ {"q": "the yellow is not lined up with the other colours", "topic": "misregistration"},
+ {"q": "text looks doubled with a red shadow", "topic": "misregistration"},
+ {"q": "after the humidity rose the colours stopped lining up", "topic": "misregistration"},
+ {"q": "registration marks do not overlap", "topic": "misregistration"},
+ {"q": "prints are coming out duller than the approved proof", "topic": "colour_drift"},
+ {"q": "skin tones look too red today", "topic": "colour_drift"},
+ {"q": "everything looks a bit cooler and bluer than yesterday", "topic": "colour_drift"},
+ {"q": "we changed paper stock and now the colour is off", "topic": "colour_drift"}
+]
